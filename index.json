@@ -1,0 +1,135 @@
+{
+  "format": 1,
+  "name": "My Plugin Repository",
+  "description": "Example plugin repository from the Valenced plugin template.",
+  "plugins": {
+    "com.example.emojis": {
+      "name": "Example Emojis",
+      "description": "Example emoji packs for Valenced.",
+      "author": "Your Name",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://screengui.github.io/age-gate-bypass/pool/com.example.emojis@1.0.0.zip",
+          "sha256": "95473fe7aa4b5c801abd73a11c31d25e043b33cc9401ac42b89cab15b87f22d0",
+          "size": 7333,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.example.fonts": {
+      "name": "Example Fonts",
+      "description": "Example font packs for Valenced.",
+      "author": "Your Name",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://screengui.github.io/age-gate-bypass/pool/com.example.fonts@1.0.0.zip",
+          "sha256": "420302908880990d86146c788f562f19e5867fb89dc78db9fbb2e247d5f574c9",
+          "size": 2424635,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.example.icons": {
+      "name": "Example Icons",
+      "description": "Example icon packs for Valenced.",
+      "author": "Your Name",
+      "channels": {
+        "latest": "1.1.0"
+      },
+      "versions": {
+        "1.1.0": {
+          "url": "https://screengui.github.io/age-gate-bypass/pool/com.example.icons@1.1.0.zip",
+          "sha256": "166305f5bd77ead81ceed49b1302d58073411d4eef6306cea0c6ef8d73007bb4",
+          "size": 6809,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.example.themes": {
+      "name": "Example Themes",
+      "description": "Example themes for Valenced.",
+      "author": "Your Name",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://screengui.github.io/age-gate-bypass/pool/com.example.themes@1.0.0.zip",
+          "sha256": "efc4e35c60c0ff11bb6b77cfd0fd228de02f37a6ad6f35d8463d63170859252f",
+          "size": 91233,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "dev.you.age-gate-bypass": {
+      "name": "Age Gate Bypass",
+      "description": "Skips the age verification screen and opens age restricted channels directly.",
+      "author": "You",
+      "icon": "EyeSlashIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://screengui.github.io/age-gate-bypass/pool/dev.you.age-gate-bypass@1.0.0.zip",
+          "sha256": "f6f81dd53f8109f05b97762f5118127c7446e4a81d93eb1f16cfdefb6c1bca32",
+          "size": 1231,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    }
+  }
+}
