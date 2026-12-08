@@ -1,0 +1,16 @@
+{
+    "format": 1,
+    "id": "dev.you.age-gate-bypass",
+    "name": "Age Gate Bypass",
+    "description": "Skips the age verification screen and opens age restricted channels directly.",
+    "icon": "EyeSlashIcon",
+    "author": "You",
+    "version": "1.0.0",
+    "dependencies": {
+        "valenced.api": { "version": ">=1" },
+        "discord": { "version": "*" }
+    },
+    "dist": {
+        "script": "index.js"
+    }
+}
