@@ -130,6 +130,29 @@
           }
         }
       }
+    },
+    "remove-age-gate": {
+      "name": "Remove Age Gate",
+      "description": "Suppresses the client-side age-verification modal.",
+      "author": "chef",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://screengui.github.io/age-gate-bypass/pool/remove-age-gate@1.0.0.zip",
+          "sha256": "f211a63a0042f58b19f7c449c123c859bbd5f7c76f08943abe7084a39b0dfd0d",
+          "size": 1196,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
     }
   }
 }
