@@ -1,16 +1,15 @@
 {
-    "format": 1,
-    "id": "dev.you.age-gate-bypass",
-    "name": "Age Gate Bypass",
-    "description": "Skips the age verification screen and opens age restricted channels directly.",
-    "icon": "EyeSlashIcon",
-    "author": "You",
-    "version": "1.0.0",
-    "dependencies": {
-        "valenced.api": { "version": ">=1" },
-        "discord": { "version": "*" }
-    },
-    "dist": {
-        "script": "index.js"
-    }
+  "format": 1,
+  "id": "remove-age-gate",
+  "name": "Remove Age Gate",
+  "description": "Suppresses the client-side age-verification modal.",
+  "author": "chef",
+  "version": "1.0.0",
+  "dependencies": {
+    "valenced.api": { "version": ">=1 <2" },
+    "discord": { "version": "*" }
+  },
+  "dist": {
+    "script": "index.js"
+  }
 }
