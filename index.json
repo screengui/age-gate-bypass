@@ -113,13 +113,26 @@
       "author": "You",
       "icon": "EyeSlashIcon",
       "channels": {
-        "latest": "1.0.0"
+        "latest": "1.1.0"
       },
       "versions": {
         "1.0.0": {
           "url": "https://screengui.github.io/age-gate-bypass/pool/dev.you.age-gate-bypass@1.0.0.zip",
           "sha256": "f6f81dd53f8109f05b97762f5118127c7446e4a81d93eb1f16cfdefb6c1bca32",
           "size": 1231,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.1.0": {
+          "url": "https://screengui.github.io/age-gate-bypass/pool/dev.you.age-gate-bypass@1.1.0.zip",
+          "sha256": "4333dc6a4fb8b409b25373ac3a8cd96b881acaa8c06b0dc3c4a40f021c42f684",
+          "size": 1259,
           "dependencies": {
             "valenced.api": {
               "version": ">=1"
