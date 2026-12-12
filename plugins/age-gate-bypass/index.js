@@ -1,28 +1,27 @@
-(() => {
-    const { after } = valenced.patcher;
-    const { getStore, onFluxEventDispatched } = valenced.discord.flux;
+const { after } = valenced.patcher;
+const { getStore, onFluxEventDispatched } = valenced.discord.flux;
 
-    const touched = new Set();
-    let storage;
+const touched = new Set();
+let storage;
 
-    const isOn = () => storage?.cache?.enabled !== false;
+const isOn = () => storage?.cache?.enabled !== false;
 
-    function spoof(user) {
-        if (!user || typeof user !== "object") return;
-        if (Object.getOwnPropertyDescriptor(user, "nsfwAllowed")?.get) return;
-        const original = user.nsfwAllowed;
-        touched.add(user);
-        Object.defineProperty(user, "nsfwAllowed", {
-            configurable: true,
-            enumerable: true,
-            get: () => (isOn() ? true : original),
-            set: () => { },
-        });
-    }
+function spoof(user) {
+    if (!user || typeof user !== "object") return;
+    if (Object.getOwnPropertyDescriptor(user, "nsfwAllowed")?.get) return;
+    const original = user.nsfwAllowed;
+    touched.add(user);
+    Object.defineProperty(user, "nsfwAllowed", {
+        configurable: true,
+        enumerable: true,
+        get: () => (isOn() ? true : original),
+        set: () => { },
+    });
+}
 
-    const define = typeof plugin === "function" ? plugin : globalThis.plugin;
+const define = typeof plugin === "function" ? plugin : globalThis.plugin;
 
-    return define({
+export default define({
         jsonStorage: { load: true, default: { enabled: true } },
 
         init({ cleanup, jsonStorage, logger }) {
@@ -75,6 +74,5 @@
                     onValueChange: value => api.jsonStorage.set({ enabled: value }),
                 }),
             });
-        },
-    });
-})()
+    },
+});
