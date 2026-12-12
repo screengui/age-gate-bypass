@@ -4,7 +4,7 @@
     "name": "Age Gate Bypass",
     "description": "Skips the age verification screen and opens age restricted channels directly.",
     "author": "You",
-    "version": "1.4.0",
+    "version": "1.5.0",
     "dependencies": {
         "valenced.api": { "version": ">=1" },
         "discord": { "version": "*" }
