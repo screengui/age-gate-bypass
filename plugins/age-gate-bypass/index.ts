@@ -12,14 +12,13 @@ export default plugin({
                 const user = userStore?.getCurrentUser?.()
                 if (!user || typeof user !== 'object') return
 
+                // only nsfwAllowed. ageVerificationStatus made the channel reload forever
                 if (user.nsfwAllowed !== true) user.nsfwAllowed = true
-                if (user.ageVerificationStatus !== 3) user.ageVerificationStatus = 3
             } catch { /* store not ready, next tick */ }
         }
 
-        // return from start immediately, touch nothing during boot
         const first = setTimeout(apply, 0)
-        const timer = setInterval(apply, 5000)
+        const timer = setInterval(apply, 10000)
 
         cleanup(() => {
             stopped = true
@@ -27,10 +26,9 @@ export default plugin({
             clearInterval(timer)
         })
 
-        for (const event of ['CONNECTION_OPEN', 'CURRENT_USER_UPDATE']) {
+        for (const event of ['CONNECTION_OPEN', 'CURRENT_USER_UPDATE', 'CHANNEL_SELECT']) {
             cleanup(
                 onFluxEventDispatched(event, payload => {
-                    // write after the dispatch settles, not during it
                     setTimeout(apply, 0)
                     return payload
                 }),
