@@ -111,9 +111,8 @@
       "name": "Age Gate Bypass",
       "description": "Skips the age verification screen and opens age restricted channels directly.",
       "author": "You",
-      "icon": "EyeSlashIcon",
       "channels": {
-        "latest": "1.1.0"
+        "latest": "1.3.0"
       },
       "versions": {
         "1.0.0": {
@@ -133,6 +132,19 @@
           "url": "https://screengui.github.io/age-gate-bypass/pool/dev.you.age-gate-bypass@1.1.0.zip",
           "sha256": "4333dc6a4fb8b409b25373ac3a8cd96b881acaa8c06b0dc3c4a40f021c42f684",
           "size": 1259,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "1.3.0": {
+          "url": "https://screengui.github.io/age-gate-bypass/pool/dev.you.age-gate-bypass@1.3.0.zip",
+          "sha256": "11bcf4879739ff961da77f7fa952a338694b3a03268efd0f18a95ad1490c7a57",
+          "size": 1246,
           "dependencies": {
             "valenced.api": {
               "version": ">=1"
